@@ -1,0 +1,4 @@
+pydantic
+typing
+python-dotenv
+groq
