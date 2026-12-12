@@ -2,3 +2,4 @@ pydantic
 typing
 python-dotenv
 groq
+pandas

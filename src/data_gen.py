@@ -11,11 +11,12 @@ CATEGORIES = ["billing", "delivery", "technical", "account", "other"]
 PRIORITIES = ["low", "medium", "high"]
 SENTIMENTS = ["positive", "neutral", "negative", "angry"]
 STYLES = [
-    "عامية مصرية قصيرة",
-    "عامية مصرية طويلة فيها تفاصيل",
-    "فصحى مبسطة",
-    "عامية فيها أخطاء إملائية",
-    "عربي مكتوب بحروف إنجليزي مخلوط بكلمات إنجليزي",
+    "short and casual, 1-2 sentences",
+    "long and detailed, with background on what happened",
+    "polite and formal",
+    "informal with typos and lowercase, like a text message",
+    "frustrated and rambling, with some capital letters",
+    "very short, almost just keywords",
 ]
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
@@ -65,6 +66,7 @@ def make_batch(llm, n=3):
           )
           break
       except RateLimitError:
+          print(f"Rate limit error, retrying in {10 * (attempt + 1)} seconds...")
           time.sleep(10 * (attempt + 1))
   else:
       return []
@@ -72,6 +74,7 @@ def make_batch(llm, n=3):
   try:
       batch = GenBatch.model_validate_json(completion.choices[0].message.content)
   except ValidationError:
+      print("Validation error, returning empty batch...")
       return []                               
 
   rows = []
@@ -99,4 +102,4 @@ def generate(llm, target=1500, path="data/raw.jsonl"):
                 count += 1
 
 if __name__ =="__main__":
-    generate(LLM, target=1500, path="data/raw.jsonl")
+    generate(LLM, target=500, path="data/raw.jsonl")
