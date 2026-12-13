@@ -3,3 +3,5 @@ typing
 python-dotenv
 groq
 pandas
+langchain-core
+langchain-groq
