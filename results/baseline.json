@@ -1,0 +1,713 @@
+{
+  "metrics": {
+    "valid_rate": 1.0,
+    "category": 0.68,
+    "priority": 0.48,
+    "sentiment": 0.59,
+    "order_id": 0.97,
+    "all_fields": 0.17,
+    "latency": 6.118158874511718
+  },
+  "preds": [
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": "EG63812",
+      "summary": "The customer is experiencing severe 5G connectivity issues. The case has been escalated to the senior network engineering team for immediate investigation."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is extremely angry about previous emails being ignored and the lack of a paper trail regarding their representative. They are demanding immediate human attention and a stop to robotic replies."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG23052",
+      "summary": "Customer is frustrated and angry that their account remains locked despite sending verification three days ago. They are requesting immediate unblocking to check order EG23052."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Notification confirming the resolution of a 5G network connectivity issue and appreciation for customer feedback."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer support response explaining that new account features may be delayed due to high volume, but no action is required from the user."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is highly frustrated with a delayed priority delivery (45 minutes late) resulting in cold food and missing utensils despite clear customization notes. They are demanding an immediate explanation for the service failure."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG94976",
+      "summary": "Customer is stranded and angry because the driver disappeared mid-ride for order EG94976."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer feedback expressing satisfaction with a recent delivery that was smooth, safe, and prompt."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is highly dissatisfied with a delivery where liquid items leaked onto paper products because the driver ignored specific instructions to separate them. This is the third similar incident this month, and the customer is threatening to escalate the issue to local management due to perceived systemic failures in driver training and quality control."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "The user is reporting a recurring technical issue where the mobile app's delivery status notifications are significantly delayed or fail to update, unlike the real-time web dashboard. This caused a critical problem with a time-sensitive package, and the user is requesting a technical review and a high-priority fix to ensure consistent performance across all platforms."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG44627",
+      "summary": "Customer received a baggage refund for order EG44627 and is inquiring if the original flight reservation remains active."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer expresses satisfaction with the 5G plan and network infrastructure after successfully troubleshooting a signal issue themselves. They resolved a device configuration problem (LTE lock) by resetting SIM data and clearing DNS, resulting in improved latency and successful VR streaming."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is experiencing slow and unreliable Wi-Fi performance."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG36671",
+      "summary": "Support team response acknowledging delivery issues for order EG36671, expressing regret and commitment to resolution."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": "EG80502",
+      "summary": "Customer is requesting confirmation that the 'Launch Partner' discount was correctly removed from their account after its expiration, to ensure accurate budgeting for the upcoming standard rate cycle. They are not disputing the charge but seeking clarification to close the loop in their internal accounting."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is frustrated about the delayed delivery of their router and urgently needs it."
+    },
+    {
+      "category": "billing",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": "EG53705",
+      "summary": "Customer reports a discrepancy between the billed amount for order EG53705 and the amount they originally signed up for."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The company is apologizing for unauthorized changes to the user's payment profile and has temporarily secured the account while security specialists investigate."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer confirms that the password reset functionality is working correctly."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer care response stating that the monthly maintenance fee for account EG35560 is non-refundable according to the subscription agreement."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG60528",
+      "summary": "Customer is extremely frustrated due to a delivery issue where the driver marker moved in circles for an hour, no one answered the phone, and the food's condition is uncertain. They are requesting a fix or compensation for the poor experience."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG95788",
+      "summary": "Customer provided positive feedback regarding a smooth landing and recommended the service."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG66753",
+      "summary": "Customer confirms satisfaction with travel experience and acknowledges that the delayed payment confirmation for transaction EG66753 was resolved correctly."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG41230",
+      "summary": "Customer provided high praise for the recent security update and verification process, noting the intuitive portal and helpful support chat. The account flag linked to transaction EG41230 has been cleared, and the customer is satisfied with the resolution."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG77234",
+      "summary": "Customer received their device and is satisfied with the smooth delivery process."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "User reports a font rendering issue in a PDF download for ticket EG14390 but states it is readable and not a major concern."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "User is unable to log in and the password reset function is not working. They are requesting a quick fix."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": "EG69829",
+      "summary": "Confirmation that the recent transaction charge matches the standard service fee as per the terms of service."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Apology for a delay in initiating a bank-to-bank transfer due to a system backlog. The technical team is investigating, and the transfer will complete automatically once the queue clears."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": "EG67318",
+      "summary": "Customer is dissatisfied with the quality of the food, specifically noting that it arrived cold and the noodles were soggy."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports that a gift arrived late and the wrapping was torn, causing the surprise to be spoiled and resulting in disappointment."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer inquired about a verification step required for a recent login attempt. The support team explained it is a standard security measure and requested details if the customer believes it was unnecessary."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The provider apologized for intermittent signal drops and scheduled a remote diagnostic check to identify infrastructure issues."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is extremely angry about a delivery that arrived hours late, was lukewarm, and had missing items. They are demanding a specific explanation for the logistics failure and are rejecting generic apologies."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": "EG65738",
+      "summary": "The company is apologizing for a double billing error on order EG65738 and has initiated a refund which is expected to be processed within 3-5 business days."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer is happy with the delivery, praising the driver's friendliness, punctuality, and the food's quality."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is angry that their food delivery is significantly past the estimated time. They are frustrated by automated status emails and feel their time and money were wasted. They are requesting an immediate explanation of the current status."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer received a delivery notification and expressed pleasant surprise that the order was already on its way."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG13333",
+      "summary": "Customer is extremely angry and distressed because their order was left at the wrong address and the driver left before they could receive it. The customer reports that the car interior was messy (puddle of sauce) and half the items are missing. They are demanding immediate resolution and their food back."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "User reports a critical error due to missing profile data and requests support."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG52096",
+      "summary": "Customer is angry about the lack of updates on order EG52096 and describes the service as the worst they have ever experienced."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "User requests account deletion and mandatory data removal. No active orders."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Confirmation that a billing system error has been rectified, a corrective credit has been applied, and the dashboard has been updated."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "User reports that profile details did not sync with linked accounts and is inquiring if this is a known issue or a glitch."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer expresses extreme relief and gratitude after technical support successfully resolved a login credential reset and transaction verification issue."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Apology for delays caused by a scheduling algorithm issue, with a technical review in progress."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "angry",
+      "order_id": "EG78315",
+      "summary": "Customer reports router blinking red and intermittent internet outages despite following manual instructions. Ticket ID EG78315 provided."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG70874",
+      "summary": "Customer is happy with the new account portal and confirms their order is looking good. They also thank support for a previous address update."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG70864",
+      "summary": "Customer provided positive feedback regarding a recent ride, noting a minor connectivity issue with the live tracking feature that did not affect the journey."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": "EG42565",
+      "summary": "The customer is being informed that a discrepancy in account activity for order EG42565 is under urgent investigation to ensure account security, with a response expected within 24 hours."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer is expressing extreme gratitude and relief after a phantom auto-debit charge was reversed. They are pleased with the expedited service and the resolution of the issue."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "angry",
+      "order_id": "EG87004",
+      "summary": "Customer reports no phone signal in their office despite paying for a 4G upgrade. They are frustrated by the lack of service and the slow response time, though they state they are not in a rush."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer confirms subscription renewal terms and account preference updates, expressing gratitude for the support."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG33930",
+      "summary": "Customer is angry about a two-week pending status on transaction EG33930, causing financial issues with rent. They are frustrated by the slow system and long wait times in the chat queue, requesting immediate release of the hold."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports that the tracking page is broken and not loading, causing frustration."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG38772",
+      "summary": "Customer is angry about slow support and requests an invoice for order EG38772 immediately, threatening a refund if not resolved."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "User is experiencing repeated app crashes when attempting to request a ride, causing them to be late for a critical meeting. They are demanding an immediate fix and threatening to delete the app."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG58033",
+      "summary": "Customer is angry about their account being locked after multiple failed login attempts and is requesting immediate resolution."
+    },
+    {
+      "category": "billing",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The support team has resolved a synchronization issue with the client's direct debit schedule, confirming that the next payment will process correctly and apologizing for the confusion."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "User is unable to log in and the password reset function is not working, causing a team-wide blockage. The issue is marked as urgent."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG28552",
+      "summary": "Customer confirms tracking information is accurate and expresses satisfaction."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG90209",
+      "summary": "Customer is inquiring about the status of order EG90209, which is taking longer than expected."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "angry",
+      "order_id": "EG26892",
+      "summary": "Customer is frustrated about a missing item (pickles) in order EG26892 despite the app showing it as delivered. They are annoyed at having to re-order and feel the process was flawed, though they appreciate the fast delivery speed."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG33405",
+      "summary": "Customer is extremely frustrated that their account still shows 'Pending Payment' despite a successful transaction for order EG33405 two days ago. This has blocked access to premium features, disrupting a critical team meeting. Previous support attempts yielded only automated responses. Customer demands immediate correction and an explanation for the error."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The secure checkbook delivery is taking longer than usual, but the team is monitoring it and will provide updates."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer is expressing dissatisfaction with the comfort level of a seat."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "User reports that recent updates are causing exports to break, resulting in blank files."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG37675",
+      "summary": "Customer is happy that their order arrived 5 minutes early and praises the rider's speed and the service."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG86762",
+      "summary": "Customer is angry about their account being deleted and is requesting immediate restoration."
+    },
+    {
+      "category": "other",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is stuck abroad due to a missed connection and reports a lack of assistance."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "User is happy with the recent app update, noting faster map loading and a new look."
+    },
+    {
+      "category": "billing",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG24096",
+      "summary": "The customer reported a valid discount code was not applied to their invoice. The finance team has manually corrected the total and issued a credit for the difference."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer is experiencing data transfer delays impacting critical business operations under account EG73441. A configuration reset of the dedicated line has been prioritized to restore optimal bandwidth."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG26017",
+      "summary": "Customer shared a positive experience regarding a mobile plan upgrade and network reliability. They noted a minor issue with data usage tracking (Wi-Fi mislabeled as mobile data) which they resolved themselves by adjusting settings. They suggested the app could better highlight this distinction but are fully satisfied with the service and documentation."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports that dining options listed as open for delivery during a holiday weekend were actually closed, causing system errors and frustration. They are requesting a formal explanation of the technical or operational issues and details on measures being taken to ensure accurate business hours."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Confirmation that billing preferences have been updated as requested."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is unable to access pre-downloaded content on a plane, with files showing as downloaded but failing to play due to unavailability or corruption. Troubleshooting steps like re-downloading and logging out have failed. Customer is demanding immediate data restoration and an explanation."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is upset about a change in shipping policy that increased delivery time from 3 days to 2 weeks for a recently placed order."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "negative",
+      "order_id": "EG17073",
+      "summary": "Customer reports that the burger fell out of the box and fries were crushed due to the driver rushing. The customer is dissatisfied but indicates they can live with the situation."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG83504",
+      "summary": "Customer is experiencing a critical technical issue where the tracking system for a legally mandated wheelchair assistance request (Order EG83504) is inaccessible due to persistent 'Connection Timeout' errors. The customer has attempted to resolve this via phone support without success and is demanding immediate written confirmation that the assistance has been registered."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": "EG61574",
+      "summary": "The client is expressing anger and concern regarding data privacy and security issues linked to order EG61574. The company has acknowledged the issue and initiated an urgent security review and audit of access logs."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG48353",
+      "summary": "Customer is happy to receive an update that their order is on its way and is excited to start streaming."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is unable to update their drop-off address due to a frozen input field. They are in a hotel room with no internet and are waiting in the rain for a driver who is heading to the wrong location. The customer is highly frustrated and demands a fix for the UI bug."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG88000",
+      "summary": "Customer reports severe streaming lag on their TV, making it unwatchable. They are demanding a refund or immediate technical resolution and express strong dissatisfaction."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "User is furious because the driver's location is not showing on the map (displaying 'driver offline') despite the driver being physically present. The user is waiting in the rain and is concerned about safety and the broken GPS tracking."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer reports severe audio and subtitle synchronization issues (10-second delay) on a premium account. The issue persists across multiple devices and troubleshooting steps. This is a recurring problem (third time this week), causing significant frustration and a threat to cancel the subscription."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": "EG83771",
+      "summary": "The customer is reporting a potential error in the billing status for order EG83771 and is expediting the investigation to resolve the issue promptly."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG18503",
+      "summary": "Customer is expressing gratitude for the successful installation of a new fiber optic line. The technician was professional and resolved a minor audio static issue by adjusting the cable and updating firmware. The service has been stable for 24 hours, and the customer is satisfied with the technical guide and overall experience."
+    },
+    {
+      "category": "billing",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The message is a formal apology from the support team regarding a previous billing inquiry, expressing regret for poor communication and promising to review account details to ensure charges are accurate."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Confirmation of a subscription tier upgrade to premium, with benefits enabled immediately."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The company is apologizing for a billing error that does not match the customer's contractual terms. The disputed amount has been suspended pending a review by the finance department, and a preliminary resolution will be provided within the hour."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG50763",
+      "summary": "Customer confirms tax calculations on receipt EG50763 are correct and praises the billing team for fixing a previous bug."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer confirms receipt of refund and expresses appreciation for the quick processing."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "User is frustrated with the new UI update, specifically citing a broken recommendation algorithm (suggesting watched movies and disliked genres) and a lagging search bar. They request high-priority fixes as they rely on the service for daily use."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The company is apologizing for the inconvenience caused by the driver's strict adherence to the designated pick-up location and is working on improving in-app guidelines to provide more flexible and contextual support."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer provided positive feedback regarding a recent order for a home router upgrade, praising the exceptional delivery process, real-time tracking, and secure packaging."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer is dissatisfied with the taste and price of a snack, describing it as tasteless and expensive."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "User reports the app freezes before a ride can be requested, causing frustration while stuck in traffic."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer reported difficulty updating profile details. Technical team is investigating, and customer was advised to retry during off-peak hours."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG40229",
+      "summary": "Customer reports recurring timestamp shifts in export logs during daylight saving transitions, causing compliance audit confusion. Additionally, outdated help center articles are exacerbating the issue. Customer requests a root cause investigation and knowledge base updates, citing a potential SLA violation regarding data integrity."
+    }
+  ]
+}

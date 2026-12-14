@@ -4,23 +4,13 @@ from groq import Groq, RateLimitError
 from typing import List
 from pydantic import BaseModel, ValidationError
 from schema import Ticket
+from rubric import *
 
 load_dotenv()
 
-CATEGORIES = ["billing", "delivery", "technical", "account", "other"]
-PRIORITIES = ["low", "medium", "high"]
-SENTIMENTS = ["positive", "neutral", "negative", "angry"]
-STYLES = [
-    "short and casual, 1-2 sentences",
-    "long and detailed, with background on what happened",
-    "polite and formal",
-    "informal with typos and lowercase, like a text message",
-    "frustrated and rambling, with some capital letters",
-    "very short, almost just keywords",
-]
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
-LLM = "qwen/qwen3.8-27b"
+LLM = os.getenv("LLM_NAME")
 
 class Gen(BaseModel):
   message: str
@@ -29,28 +19,28 @@ class Gen(BaseModel):
 class GenBatch(BaseModel):
   items: List[Gen]
 
-DOMAINS = ["telecom", "food delivery", "online shopping", "banking app",
-           "ride hailing", "streaming service", "airline", "SaaS software"]
 
-PROMPT = """Write {n} different customer support messages for a {domain} company.
-Every message must match:
-- Issue type: {category}
-- Priority: {priority}
-- Customer sentiment: {sentiment}
-- Writing style: {style}
+GEN_PROMPT = """You are creating training data for a customer-support triage model.
+
+{rubric}
+
+Write {n} different customer messages for a {domain} company. Each must clearly be:
+- category: {category}
+- priority: {priority}
+- sentiment: {sentiment}
+Writing format: {style}
 {order_line}
-For each message also write a one-sentence English summary.
-Make the messages differ in topic and wording.
-Return JSON only in this format:
-{{"items": [{{"message": "...", "summary": "..."}}]}}"""
+
+Rules:
+- Category, priority and sentiment must be recognizable from the message content and wording alone, following the definitions above.
+- Do not name the labels explicitly (never write things like "this is high priority").
+- The tone comes ONLY from the sentiment, regardless of the writing format.
+- Each message must describe a different specific situation.
+- summary: one neutral, third-person English sentence with no emotion words.
+
+Return JSON only: {{"items": [{{"message": "...", "summary": "..."}}]}}"""
 def make_batch(llm, n=3):
-  combo = dict(
-    category=random.choice(CATEGORIES),
-    priority=random.choice(PRIORITIES),
-    sentiment=random.choice(SENTIMENTS),
-    style=random.choice(STYLES),
-    domain=random.choice(DOMAINS)
-  )
+  combo = sample_combo()
   has_id = random.random() < 0.5
   order_line = "- Each message must include the text <ORDER_ID> in place of the order number" if has_id else "- Do not mention any order numbers"
 
@@ -59,7 +49,7 @@ def make_batch(llm, n=3):
           completion = client.chat.completions.create(
               model=llm,
               messages=[{"role": "user",
-                          "content": PROMPT.format(n=n, order_line=order_line, **combo)}],
+                          "content": GEN_PROMPT.format(rubric=RUBRIC, n=n, order_line=order_line, **combo)}],
               response_format={"type": "json_object"},
               temperature=1.0,
               max_completion_tokens=1500,
@@ -69,6 +59,7 @@ def make_batch(llm, n=3):
           print(f"Rate limit error, retrying in {10 * (attempt + 1)} seconds...")
           time.sleep(10 * (attempt + 1))
   else:
+      print("Failed to generate batch after 3 attempts, returning empty batch...")
       return []
 
   try:
@@ -94,6 +85,8 @@ def generate(llm, target=1500, path="data/raw.jsonl"):
     seen, count = set(), 0
     with open(path, "a", encoding="utf-8") as f:
         while count < target:
+            if count % 100 == 0:
+                print(f"Generated {count} ({count / target * 100:.1f}%) messages so far...")
             for r in make_batch(llm):
                 if r["message"] in seen:
                     continue
@@ -102,4 +95,4 @@ def generate(llm, target=1500, path="data/raw.jsonl"):
                 count += 1
 
 if __name__ =="__main__":
-    generate(LLM, target=500, path="data/raw.jsonl")
+    generate(LLM, target=1000, path="data/raw.jsonl")

@@ -5,3 +5,4 @@ groq
 pandas
 langchain-core
 langchain-groq
+tqdm
