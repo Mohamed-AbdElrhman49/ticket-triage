@@ -52,7 +52,7 @@ def make_batch(llm, n=3):
                           "content": GEN_PROMPT.format(rubric=RUBRIC, n=n, order_line=order_line, **combo)}],
               response_format={"type": "json_object"},
               temperature=1.0,
-              max_completion_tokens=1500,
+              timeout=120.0
           )
           break
       except RateLimitError:
@@ -82,17 +82,30 @@ def make_batch(llm, n=3):
   return rows
 
 def generate(llm, target=1500, path="data/raw.jsonl"):
-    seen, count = set(), 0
+
+    if os.path.exists(path): 
+        print(f"Loading file {path} ...")
+        raws = [json.loads(l) for l in open(path, encoding="utf-8")]
+        print(f"Loaded {len(raws)} messages ({len(raws)/target *100:.2f}%) successfully.")
+    
+    seen = set(r["message"] for r in raws) if os.path.exists(path) else set()
+    count =  len(seen) if os.path.exists(path) else 0
+    each100 = (count // 100) * 100
+    
     with open(path, "a", encoding="utf-8") as f:
         while count < target:
-            if count % 100 == 0:
+            if count >= each100:
                 print(f"Generated {count} ({count / target * 100:.1f}%) messages so far...")
+                each100 += 100
+
             for r in make_batch(llm):
                 if r["message"] in seen:
                     continue
                 seen.add(r["message"])
                 f.write(json.dumps(r, ensure_ascii=False) + "\n")
                 count += 1
+        else:
+            print(f"Finished generating {count} messages.")
 
 if __name__ =="__main__":
-    generate(LLM, target=1000, path="data/raw.jsonl")
+    generate(LLM, target=500, path="data/raw.jsonl")

@@ -40,6 +40,9 @@ for r in tqdm(test):
 
 golds = [r["label"] for r in test]
 res = score(preds, golds)
-res["latency"] = sum(latencies)/len(latencies)
+try:
+    res["latency"] = sum(latencies)/len(latencies)
+except:
+    res["latency"] = None
 print(res)
 json.dump({"metrics":res,"preds":preds},open("results/baseline.json","w",encoding="utf-8"),ensure_ascii=False,indent=2)    
