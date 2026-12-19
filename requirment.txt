@@ -6,3 +6,7 @@ pandas
 langchain-core
 langchain-groq
 tqdm
+torch
+transformers
+trl
+peft

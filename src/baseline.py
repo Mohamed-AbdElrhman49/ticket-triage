@@ -24,22 +24,28 @@ prompt = ChatPromptTemplate.from_messages([
 chain = prompt | ChatGroq(model=LLM_NAME,temperature=0.0,api_key=os.getenv("GROQ_API_KEY")) | parser
 
 test = [json.loads(l) for l in open("data/test.jsonl",encoding="utf-8")]
-preds, latencies = [], []
+preds, golds, latencies = [], [], []
 
 for r in tqdm(test):
     t0 = time.time()
     try:
         preds.append(chain.invoke({"message":r["message"]}).model_dump())
+        golds.append(r["label"])
+
     except OutputParserException:
         preds.append(None)
+        golds.append(r["label"])
+
     except Exception as e:
-        print(f"Error occurred while processing message:\n{e}")
+        print(f" Error occurred while processing message:\n{e}")
         break
     latencies.append(time.time()-t0)
     time.sleep(1)
 
-golds = [r["label"] for r in test]
+
 res = score(preds, golds)
+res["Test set size"] = len(test)
+res["Samples that Were Processed"] = len(golds)
 try:
     res["latency"] = sum(latencies)/len(latencies)
 except:

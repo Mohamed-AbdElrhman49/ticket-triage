@@ -1,12 +1,351 @@
 {
   "metrics": {
-    "valid_rate": 0.0,
-    "category": 0.0,
-    "priority": 0.0,
-    "sentiment": 0.0,
-    "order_id": 0.0,
-    "all_fields": 0.0,
-    "latency": null
+    "valid_rate": 1.0,
+    "category": 0.8333333333333334,
+    "priority": 0.6666666666666666,
+    "sentiment": 0.8958333333333334,
+    "order_id": 0.9583333333333334,
+    "all_fields": 0.3958333333333333,
+    "Test set size": 100,
+    "Samples that Were Processed": 48,
+    "latency": 5.669318417708079
   },
-  "preds": []
+  "preds": [
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG25622",
+      "summary": "Customer is angry that a $50 promo code was not applied to order EG25622, resulting in an overcharge. They are threatening to post on Twitter if the issue is not resolved."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer reports a checkbook order is delayed beyond the estimated 3-5 business days, currently marked as 'Out for Delivery' for 7 days without receipt."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG55501",
+      "summary": "Customer has not received a physical gift card, which was due three days ago, and is requesting a status update."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG56486",
+      "summary": "Customer is inquiring about the status of order EG56486, which has not been updated in tracking for three days and is showing as 'in transit' without courier details. They are requesting an updated delivery estimate."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer is locked out of their account due to a stolen phone and compromised backup codes. They have a critical deadline in 18 hours to export confidential business data and are requesting immediate manual account recovery."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports that a package left on the porch got wet due to rain, resulting in damaged food and one missing item. They are requesting a partial refund or replacement."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG88329",
+      "summary": "Customer is expressing gratitude for the quick application of a loyalty discount to their booking."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer reports a minor delay in the login verification process but confirms the system works reliably and they successfully updated their profile. They are looking forward to future optimizations."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Delivery is delayed because the driver is at the wrong address due to outdated GPS data. The driver is searching for a new route and cannot complete the delivery until the address is verified."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer reports a tone delay and brief pause in the voicemail system, requesting information on the issue."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG94068",
+      "summary": "Customer reports a double charge of $200 for order EG94068 and a missing refund after 48 hours. They are threatening legal action if not resolved immediately."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer reports being charged twice due to a payment gateway error, with funds stuck and no refund received. They are demanding an urgent fix."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": "EG10460",
+      "summary": "Customer is following up on a duplicate authorization hold for order EG10460, which has already reversed. They are pleased with the platform's transaction settlement and notification features and are requesting confirmation that the final charge matches the original quoted amount."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer is unable to verify their email address because the confirmation link is not arriving, and they have a deadline to complete this today."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": "EG34803",
+      "summary": "Customer requests an update to their account email address."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer provided positive feedback regarding the ease of use and content selection of the new in-flight entertainment system."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG13896",
+      "summary": "Customer reports that order EG13896 is marked as delivered in the app but has not been received. They are requesting an investigation into whether the delivery address was incorrect."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG43139",
+      "summary": "Customer reports losing their deposit due to a broken app and threatens to cancel their subscription within 5 minutes if not fixed."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG96444",
+      "summary": "Customer is unable to change their phone number for two-factor authentication due to repeated 'verification failed' errors, resulting in a locked account. They are demanding immediate resolution."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports that the camera scan feature is blurry and fails with an error code, describing the design as frustrating."
+    },
+    {
+      "category": "delivery",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports a 20-minute delay for their ride and lack of communication from the driver, resulting in them waiting in the rain. They express disappointment with the service."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer confirms account verification is complete and compliments the interface."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer reports unauthorized access to their account and is unable to reset their password to stop it, flagging it as an urgent security issue."
+    },
+    {
+      "category": "other",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports that onboarding documentation was not sent to their client team, resulting in a missed contractual deadline by three days. They require urgent delivery of the files to avoid penalty fees."
+    },
+    {
+      "category": "billing",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer is satisfied with the previous resolution but requests a double-check of the total amount charged due to a small discrepancy in the receipt."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer reports their account was suspended without reason, causing loss of streaming access. They have a 24-hour deadline and are threatening to cancel or take legal action. They demand immediate account unlock."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "The app is freezing, failing to refresh, and not loading, causing significant inconvenience."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": "EG86148",
+      "summary": "Customer reports being double-charged for order EG86148 and requests an immediate refund."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports that the option to deactivate parental controls is greyed out and unusable, preventing them from changing the setting."
+    },
+    {
+      "category": "account",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG10545",
+      "summary": "Customer is locked out of their banking account because the password reset link is not arriving. They are frustrated and demanding immediate assistance."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "positive",
+      "order_id": null,
+      "summary": "Customer is providing positive feedback regarding the ease of updating their profile and the support team's responsiveness."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": "EG67291",
+      "summary": "Customer reports being charged three times for the same ride (EG67291) and is demanding an immediate refund, threatening legal action."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG43794",
+      "summary": "Customer reports that the route map for trip EG43794 is not displaying correctly, with the driver icon moving randomly and the ETA failing to update for several minutes during an active ride."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer is requesting verification of connection times for a multi-leg trip to ensure sufficient layover duration."
+    },
+    {
+      "category": "billing",
+      "priority": "medium",
+      "sentiment": "negative",
+      "order_id": "EG28176",
+      "summary": "Customer reports that a $10 promo code credit for a new savings account was not applied after meeting the minimum deposit requirement within the bonus period. They are requesting verification of the code processing under reference EG28176 and an update on when the credit will appear."
+    },
+    {
+      "category": "other",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer is inquiring about the release date for a new season of a show in the library."
+    },
+    {
+      "category": "billing",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG76194",
+      "summary": "Customer is inquiring whether the Enterprise plan includes single sign-on integration, noting that order EG76194 was processed for the Standard tier only."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports a card was declined but money was deducted, with a 24-hour deadline for confirmation."
+    },
+    {
+      "category": "technical",
+      "priority": "low",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports a jarring notification when accessing the discount section and has been waiting over a week for an explanation from support."
+    },
+    {
+      "category": "account",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "Customer is asking for instructions on how to disable the privacy setting that allows sharing of browsing history with partner sites."
+    },
+    {
+      "category": "delivery",
+      "priority": "low",
+      "sentiment": "neutral",
+      "order_id": "EG73162",
+      "summary": "Customer is requesting confirmation that a security code was provided to the delivery rider for order EG73162 to ensure secure access."
+    },
+    {
+      "category": "delivery",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer reports a package was stolen but marked as delivered. They are angry due to a deadline for a party tomorrow night and are threatening to report the company to consumer protection agencies if the issue is not resolved immediately with a reshipment."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": null,
+      "summary": "The user reports a bug in the CSV export function where transactions with multiple payment method associations are duplicated in the downloaded file. The issue does not affect the in-app transaction data or daily banking activities."
+    },
+    {
+      "category": "technical",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG55411",
+      "summary": "Customer reports that the transaction history page for order EG55411 takes about ten seconds to load and requests an investigation into potential performance issues."
+    },
+    {
+      "category": "technical",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports complete loss of mobile data connection since this morning, making smartphone functions unusable for critical business operations. Troubleshooting steps (restart, network reset) have failed. Immediate restoration is required."
+    },
+    {
+      "category": "account",
+      "priority": "medium",
+      "sentiment": "neutral",
+      "order_id": "EG30193",
+      "summary": "Customer is unable to log in to their account after a recent trip (EG30193) and needs access to request a receipt."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "negative",
+      "order_id": null,
+      "summary": "Customer reports an unauthorized charge for an extra seat that was not reserved and requests a correction."
+    },
+    {
+      "category": "billing",
+      "priority": "high",
+      "sentiment": "angry",
+      "order_id": null,
+      "summary": "Customer is angry about a delayed refund for a returned jacket, which is 10 days past the promised 5-day processing time. They have received only automated responses and are threatening to cancel their loyalty membership and share negative reviews if the issue is not resolved immediately."
+    }
+  ]
 }
