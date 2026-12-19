@@ -1,0 +1,1006 @@
+{
+  "processed": [
+    {
+      "message": "where is my 50$ promo code for order EG25622? you never applied it and now im out of pocket. stop ripping people off!!!! fix this money issue before i post about u on twitter. angry at this bs.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG25622",
+        "summary": "The user states that a discount was not applied to a specific order, resulting in additional cost, and demands the error be corrected immediately."
+      }
+    },
+    {
+      "message": "Hi Team,\n\nI recently ordered a new checkbook through the app, and the confirmation email stated delivery would take three to five business days. It has now been seven business days, and the item is marked as \"Out for Delivery\" in the tracking system, but I have not received it. Could you provide an update on when it might be delivered?\n\nRegards,\nSarah",
+      "label": {
+        "category": "delivery",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "A customer requests an update on a checkbook delivery that is overdue compared to the estimated timeline."
+      }
+    },
+    {
+      "message": "Hello,\n\nI am writing to let you know that I have not yet received the physical gift card I purchased with order ID EG55501. The estimated delivery date was three days ago. Could you please check the status of this shipment and provide an update on when I can expect to receive it?\n\nThank you,\nAlex",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": "EG55501",
+        "summary": "Alex reported that a physical gift card associated with order ID <ORDER_ID> is late and requested an update on its shipping status."
+      }
+    },
+    {
+      "message": "Hi support team,\n\nI am writing to check the status of my order EG56486. The tracking information has not been updated for the last three days, and it shows as 'in transit' with no specific courier details. Could you please look into why the shipment is delayed and provide an updated estimate for delivery when possible?\n\nThanks,\nSarah",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": "EG56486",
+        "summary": "A customer is requesting an update on an order that appears stuck in transit due to a lack of tracking information."
+      }
+    },
+    {
+      "message": "I am unable to log in via two-factor authentication because my phone was stolen, and the backup codes I stored have also been compromised in the breach. My account contains confidential business contracts that I must export before a board meeting scheduled in eighteen hours. Every attempt to verify my identity is failing, leaving me with no way to access my data or secure the platform against unauthorized use. This situation is critical and requires immediate manual account recovery to prevent data loss and ensure I can meet my professional obligations.",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "A customer cannot access their account due to a stolen device and compromised backup codes, needing urgent recovery before a business meeting."
+      }
+    },
+    {
+      "message": "package left on porch. neighbors said it was raining. food got wet. missing one item from box. asking for partial refund or replacement.",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer reports that a package was exposed to rain and is missing an item, requesting a partial refund or replacement."
+      }
+    },
+    {
+      "message": "Thanks for quickly applying my loyalty discount to booking EG88329; I really appreciate the smooth process!",
+      "label": {
+        "category": "billing",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": "EG88329",
+        "summary": "The customer expressed gratitude for the prompt application of a discount to their reservation."
+      }
+    },
+    {
+      "message": "I have been using the new login verification feature and find the process quite secure, though I encountered a slight delay when entering my six-digit code. The system occasionally takes a few extra seconds to validate the code, which requires a moment of patience but ultimately works every time. I successfully accessed my account and updated my shipping preferences without any further interruptions. Since the core access mechanism is reliable, this minor latency does not hinder my ability to manage my profile. I look forward to seeing if subsequent updates optimize this specific validation step.",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "The user experiences minor latency during the login verification code entry but confirms that account access and profile management remain functional."
+      }
+    },
+    {
+      "message": "wrong address. GPS showed old location. driver stuck in wrong neighborhood. searching for new route. cannot complete delivery until address verified.",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer describes a delivery issue where the driver is in the wrong neighborhood due to outdated GPS data, halting the delivery process until the address is verified."
+      }
+    },
+    {
+      "message": "EG20070 voicemail. tone delay. brief pause. normal listening. info?",
+      "label": {
+        "category": "technical",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": "EG20070",
+        "summary": "The customer is seeking information regarding a short audio delay occurring before voicemail playback on the service linked to order <ORDER_ID>."
+      }
+    },
+    {
+      "message": "I am furious! You double-charged me $200 for order EG94068, and I haven't received the refund in 48 hours! This is completely unacceptable, fix it now or I will take legal action.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG94068",
+        "summary": "The customer reported a double charge of $200 for order <ORDER_ID> and requested an immediate refund."
+      }
+    },
+    {
+      "message": "charged twice. payment gateway error. money not returned. urgent refund needed. funds stuck. fix now.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "The customer was charged twice for a flight and requests an immediate refund for the duplicate transaction."
+      }
+    },
+    {
+      "message": "I wanted to follow up on the duplicate authorization hold that appeared on my credit card statement related to the purchase in order EG10460. While the duplicate amount has automatically reversed after a few days, I am pleased with how smoothly the transaction settlement process generally works on your platform. I found the real-time notification of the payment capture to be very helpful for my personal financial planning. Could you please confirm if the final charge matches the original quoted amount exactly? Your consistent billing history display in the account section makes it very simple to monitor these details.",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": "EG10460",
+        "summary": "A customer confirms the reversal of a duplicate authorization hold and verifies the final charged amount."
+      }
+    },
+    {
+      "message": "A deadline requires me to verify my email address today, but the confirmation link is not arriving.",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The user states that an email verification link is not being received before a same-day deadline."
+      }
+    },
+    {
+      "message": "account email change EG34803 please update to new address",
+      "label": {
+        "category": "account",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": "EG34803",
+        "summary": "The customer requests to update the email address associated with their account for order <ORDER_ID>."
+      }
+    },
+    {
+      "message": "Hi there,\n\nI had the opportunity to use the new in-flight entertainment system during my last trip. I am writing to let you know that the interface was easy to navigate and the selection of content was quite good.\n\nI look forward to using the service again in the future.\n\nRegards,\nSarah",
+      "label": {
+        "category": "delivery",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "A customer provides feedback stating that the in-flight entertainment system was easy to use and had good content."
+      }
+    },
+    {
+      "message": "the app says my order EG13896 was delivered but i still have not received it. could you please look into wther the adress was wrong?",
+      "label": {
+        "category": "delivery",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": "EG13896",
+        "summary": "Customer reported that an order was marked as delivered but has not physically arrived and asked for address verification."
+      }
+    },
+    {
+      "message": "im losing my entire deposit on EG43139 because of your broken app, i need this fixed in 5 mins or im canceling my sub. u guys are incompetent and stealing from ur users. ridiculous.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG43139",
+        "summary": "The user complains about a financial loss related to a specific order and demands a solution within five minutes, threatening to cancel their subscription."
+      }
+    },
+    {
+      "message": "Dear Support Team,\n\nI am absolutely furious right now! I tried to change my phone number for two-factor authentication three times today, and the system keeps rejecting the code with a generic 'verification failed' error. This is completely ridiculous! I cannot access my account, and I am losing my patience. I need this fixed immediately. Do not email me back until it is resolved.\n\nEG96444\n\nRegards,\nAngry Customer",
+      "label": {
+        "category": "account",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": "EG96444",
+        "summary": "The customer attempted to update their phone number for two-factor authentication but encountered repeated verification errors, preventing account access."
+      }
+    },
+    {
+      "message": "camera scan. blurry. fail. error code. frustrating. bad design.",
+      "label": {
+        "category": "technical",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "A user describes a recurring failure when scanning documents due to image quality issues."
+      }
+    },
+    {
+      "message": "my ride was 20 min late and the driver never texted to let me know. i had to stand in the rain waiting for nothing. really dissapointed with this service.",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "A customer reported a delayed ride where the driver failed to provide communication during the wait time."
+      }
+    },
+    {
+      "message": "account verification EG36496 done. nice interface. thanks.",
+      "label": {
+        "category": "account",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": "EG36496",
+        "summary": "The user completed account verification for order <ORDER_ID> and praised the user interface."
+      }
+    },
+    {
+      "message": "Someone else is accessing my account right now, and I can't reset my password to stop it. This is a huge security issue I need fixed immediately!",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "A customer reports an unauthorized access to their account and an inability to reset their password to secure their profile."
+      }
+    },
+    {
+      "message": "The onboarding documentation was never sent to our new client team, causing us to miss a contractual onboarding date by three days. We need the files delivered urgently to avoid penalty fees.",
+      "label": {
+        "category": "delivery",
+        "priority": "high",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "The customer notes that missing onboarding documents caused a three-day breach of a contractual service date."
+      }
+    },
+    {
+      "message": "Thank you for the quick resolution of my previous payment issue, I am very happy with the service. I noticed a small discrepancy in the final receipt, so could you double-check the total amount charged?",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "A customer thanks the company for resolving a past issue and requests a review of a receipt total."
+      }
+    },
+    {
+      "message": "account suspended. no reason. streaming gone. deadline 24 hours. for sale or cancel. ridiculous. unlock immediately",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The user reported an unexplained account suspension with a 24-hour deadline to resolve before termination."
+      }
+    },
+    {
+      "message": "app freezing. refresh. never loads. annoying. waste of time.",
+      "label": {
+        "category": "technical",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "A user reports that the application freezes and fails to load data after refreshing."
+      }
+    },
+    {
+      "message": "I was charged twice for my recent purchase under order EG86148, which has drained part of my savings unexpectedly. I checked my bank statement three times to ensure this wasn't a display error, but the duplicate transaction is clearly listed on both ends. It is deeply frustrating to deal with this administrative oversight when I have known financial commitments coming up next week. I expect this issue to be resolved immediately and the extra funds returned to my account without delay. Please confirm the start of the refund process right away.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "negative",
+        "order_id": "EG86148",
+        "summary": "The customer reported a duplicate charge for order <ORDER_ID> and requested an immediate refund for the overpayment."
+      }
+    },
+    {
+      "message": "Hello,\n\nI have been trying to deactivate my parental controls for my child’s profile, but the option is greyed out and unusable. It is a bit annoying that I cannot simply toggle this setting without contacting support. Any updates on this?\n\nThanks,\nMichael",
+      "label": {
+        "category": "account",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "A customer notes that the parental controls option on their child's profile is disabled and cannot be toggled, preventing them from managing the settings."
+      }
+    },
+    {
+      "message": "Hello,\n\nYour app is a total disaster. I am trying to reset my password because I forgot it, but the reset link never arrives in my inbox. It has been four hours! This is unacceptable behavior for a banking service. I am locked out of my funds and your support line is useless. I expect a response on this ticket right now.\n\nEG10545\n\nSincerely,\nFrustrated User",
+      "label": {
+        "category": "account",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": "EG10545",
+        "summary": "The customer reported that password reset emails are not being delivered, resulting in an inability to log in for four hours."
+      }
+    },
+    {
+      "message": "Hi there,\n\nI hope you are doing well. I recently updated my profile to add a new delivery address and wanted to share that the process was incredibly smooth and easy to follow. I really appreciate the clear instructions and the quick response time from your support team regarding the avatar upload. It makes me feel very confident continuing to use your platform for my future meals.\n\nBest regards,\nSarah J.",
+      "label": {
+        "category": "account",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "A customer reported that updating their delivery address and avatar was a smooth and easy process."
+      }
+    },
+    {
+      "message": "i just saw my credit card statment and you charged me 3 times for the same ride EG67291 this is a joke right?? give me my money back now or i will call my lawyer. woast service ever!!!",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG67291",
+        "summary": "The user reports being triple-charged for a specific ride and demands an immediate refund while threatening legal action."
+      }
+    },
+    {
+      "message": "noticed that the route map for my trip EG43794 is not showing correctly. the driver icon moves randomly and the eta doesn't update for several minutes. the ride is still in progress but the navigation seems glitchy. is this a known issue?",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": "EG43794",
+        "summary": "The customer observes irregular marker movements and delayed ETA updates in the travel map for an active ride."
+      }
+    },
+    {
+      "message": "Subject: Assistance with connecting flight times\n\nDear Customer Support,\n\nI have booked a multi-leg trip with a connection. Could you verify if the available time between my first and second flights is sufficient according to your airline's standard connection requirements? I just want to be absolutely sure to alleviate any concerns about missing the second gate.\n\nBest regards,\nJames Taylor",
+      "label": {
+        "category": "other",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "A customer asked to verify if the planned layover time between two legs of a trip meets the airline's standard connection requirements."
+      }
+    },
+    {
+      "message": "The promo code I applied for my new savings account perk did not seem to generate the expected $10 credit by the end of the specified bonus period. I followed the instructions exactly as provided on the help page, ensuring that the minimum deposit requirement was met before the deadline passed. Given that the promotional window has closed, I am concerned that the benefit will not be applied to my account at all, which is disappointing since I relied on this incentive to switch banks. Could you verify if the code was processed correctly under reference EG28176 and advise when the pending credit might appear?",
+      "label": {
+        "category": "billing",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": "EG28176",
+        "summary": "The customer is inquiring about a missing promotional credit that was not applied after meeting the required deposit conditions."
+      }
+    },
+    {
+      "message": "hey, do you guys plan to add the new season of that show i like to the library soon? just wondering when it drops",
+      "label": {
+        "category": "other",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "A inquiring customer asks about the release schedule for a specific upcoming series."
+      }
+    },
+    {
+      "message": "Is the Enterprise plan including single sign-on integration? I see EG76194 was processed for the Standard tier only.",
+      "label": {
+        "category": "other",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": "EG76194",
+        "summary": "The customer asked for confirmation on whether their processed order included specific enterprise features."
+      }
+    },
+    {
+      "message": "card declined. money gone. deadline 24 hours. need confirmation.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer reports a failed payment where funds were deducted despite the transaction being declined, requiring verification within 24 hours."
+      }
+    },
+    {
+      "message": "Every time I open the discount section to view my available vouchers, I receive a short, jarring notification. There has been no information in the help center about what this means. I have been waiting for an explanation of this feature for over a week without a response. This experience feels quite bothersome, and I am hoping the support team can find a consistent way to handle these inquiries.",
+      "label": {
+        "category": "other",
+        "priority": "medium",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "The user experienced an unresolved issue regarding a notification in the discount section."
+      }
+    },
+    {
+      "message": "Subject: Question regarding privacy settings\n\nHi there,\n\nI am reviewing my account settings and noticed there are several options under the privacy section that I am not sure about. Specifically, I would like to know how to disable the option that allows the platform to share my browsing history with partner sites. Can you provide a link or steps on how to adjust this setting within my profile?\n\nBest regards,\nJordan",
+      "label": {
+        "category": "account",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "A customer asks for instructions on how to disable data sharing with partners in their account settings."
+      }
+    },
+    {
+      "message": "did i leave a note for this order EG73162? can somebody confirm the rider had the code to enter the building? i just want to make sure it was secure.",
+      "label": {
+        "category": "delivery",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": "EG73162",
+        "summary": "Customer requested confirmation that building access codes were provided to the rider for a specific order."
+      }
+    },
+    {
+      "message": "Subject: Package stolen, terrible service\n\nHello,\n\nI am incredibly angry and disappointed. My package was clearly stolen from my porch by the courier, yet the tracking shows it as delivered. This is ridiculous because I have a product launch party tomorrow night and need these decorations right now. You have wasted my time and money, and I will not wait days for a refund or a delay. I expect this issue to be fixed immediately with a reshipment that tracks to my address before midnight. Your lack of accountability is insulting, and I am threatening to report this to consumer protection agencies if you do not act now.\n\nSincerely,\nMark T.",
+      "label": {
+        "category": "delivery",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "A customer reported a package as stolen despite a delivered tracking status and demanded an immediate reshipment before a deadline the following day, threatening legal consequences."
+      }
+    },
+    {
+      "message": "When I try to export my last year's transaction history to a CSV file, the generated file contains duplicate entries for certain recurring payments. The export function appears to double-log each transaction that has multiple payment method associations, such as cards linked to automatic credits. I have not experienced any issues with the transaction data itself within the app, only with the formatting of the downloaded document. Since I manage my finances primarily within the application, this does not hinder my daily banking activities.",
+      "label": {
+        "category": "technical",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The user observed that the CSV export feature generates duplicate entries for specific recurring payments while in-app data remains accurate."
+      }
+    },
+    {
+      "message": "The transaction history page for order EG55411 takes about ten seconds to load. Could you check if there is a performance issue with this section?",
+      "label": {
+        "category": "technical",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": "EG55411",
+        "summary": "The user reported that the transaction page for a specific order loads slowly."
+      }
+    },
+    {
+      "message": "My mobile data connection has dropped completely since this morning, rendering all smartphone functions including navigation and work emails unusable. I have already restarted the device and reset network settings, but the issue persists without any error messages. I require immediate restoration of signal to maintain critical business operations during this travel period.",
+      "label": {
+        "category": "technical",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer reports a total loss of mobile data connectivity on their smartphone that remains unresolved after standard troubleshooting steps, requiring immediate service restoration for business needs."
+      }
+    },
+    {
+      "message": "The application has locked my account after my most recent trip on EG30193 and I am unable to log in to request a receipt.",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": "EG30193",
+        "summary": "A customer states that their account was locked following a specific ride, preventing them from logging in to obtain a receipt."
+      }
+    },
+    {
+      "message": "hey, i noticed i was charged for the extra seat but i dont think i acutally reserved it. can you please fix this? it is a bit annoying to have a random charge on my card.",
+      "label": {
+        "category": "billing",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "The customer reports an unexpected charge for an extra seat that was not reserved."
+      }
+    },
+    {
+      "message": "I still haven't received the refund for my returned jacket, even though your return policy states it would take only five days to process. It has now been ten days since I dropped off the package and my bank statement shows no credit, which is incredibly frustrating. I have reached out twice already and received only automated responses that do not help me resolve this issue. I am ready to cancel my loyalty membership and share my experience with others if this money is not returned to me promptly. Your current billing practices are negligence and I expect a human representative to contact me right now.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The customer complains about the delay in receiving a refund for a returned item and threatens to cancel their membership."
+      }
+    },
+    {
+      "message": "Although our flight was grounded for an hour, the crew kept us informed with frequent updates which made the wait much more pleasant than expected. Thank you for handling the disruption so smoothly.",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "A customer commended the frequent updates provided by the crew during a one-hour flight ground stop."
+      }
+    },
+    {
+      "message": "great job on the app update the fare estimate was spot on no surprices at the end i defintly recommend this service to friends",
+      "label": {
+        "category": "delivery",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "The customer noted the accuracy of the projected fare and recommended the service to others."
+      }
+    },
+    {
+      "message": "I am fed up with the constant call drops that are ruining my work calls, fix this ridiculous problem immediately.",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The customer experiences frequent call disconnections during work-related calls and demands a repair."
+      }
+    },
+    {
+      "message": "I just wanted to say thank you for the quick response to my feature request last week; it's really helpful to see the team listening to user feedback.",
+      "label": {
+        "category": "other",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "A customer expresses appreciation for a prompt response to a previous feature request."
+      }
+    },
+    {
+      "message": "hello. i requested a replacement for the damaged keyboard i received earlier this month. have you shipped the new one yet? im just checking to see when i can expect it to show up so i can swap it out.",
+      "label": {
+        "category": "delivery",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer checks the shipping status of a replacement keyboard previously requested for a damaged item."
+      }
+    },
+    {
+      "message": "You double-charged my card for the same subscription this month, which is absolutely ridiculous. Fix this immediately or I am taking legal action right now.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The customer reported a duplicate charge for their subscription and threatened legal action."
+      }
+    },
+    {
+      "message": "To the Billing Department,\n\nI am writing to express my extreme frustration regarding the invoice for order EG55260. The fare is 30% higher than the estimate provided in the app, and your platform offers no mechanism to justify this massive discrepancy. Every time I use your service, your billing system fails, and I am sick of having to fight for my money back. This kind of inconsistency is a complete waste of time.\n\nI demand a detailed explanation and a refund of the overcharge. If this is not resolved, I will be canceling my account and leaving a permanent one-star review on all major platforms.\n\nBest,\nDavid K.",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": "EG55260",
+        "summary": "Customer reports that the final fare for a ride was significantly higher than the app estimate and requests a dispute resolution for the overcharge."
+      }
+    },
+    {
+      "message": "Subject: Emergency Account Access Required\n\nDear Support Team,\n\nI am reaching out because my account has been suspended without notice, and I am unable to log in to manage my upcoming urgent travel. This is strictly a security and access issue, as the login page displays a 'verified blocked' error every time I attempt to sign in. I have no way to contact customer service through other channels because my contact details are currently inaccessible due to this block.\n\nMy travel deadline is tomorrow morning, and I cannot afford to be stuck. This is a critical failure on your part that is preventing me from using the service I paid for. I expect my account to be restored immediately. If I do not hear back within the hour, I will consider this a breach of contract and pursue all available legal remedies.\n\nRegards,\nAngry Traveler",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "A customer describes an unexplained account suspension preventing login before a next-day flight, demanding immediate restoration and warning of legal consequences."
+      }
+    },
+    {
+      "message": "WHERE. IS. MY. DVD. EG82921. 3 WEEKS. LATE. NO TRACKING. SCAM. WANT REFUND NOW. THIS IS UNACCEPTABLE. I AM CANCELLING",
+      "label": {
+        "category": "delivery",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG82921",
+        "summary": "The customer reportedly has not received their physical media order after three weeks and has requested a refund."
+      }
+    },
+    {
+      "message": "Hi Team,\n\nI just wanted to say that I finally managed to reset my password after realizing I had forgotten it. The notification I received was helpful, and the new password was set up within minutes. I am glad the security features are working as they should, and I feel secure knowing my account is protected. Thank you for the reliable service.\n\nCheers,\nElena R.",
+      "label": {
+        "category": "account",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "A customer confirmed that resetting their password was quick and that they feel secure about their account protection."
+      }
+    },
+    {
+      "message": "love the new cinema mode. video stutters sometimes on 4k. EG84294. still great experience though",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": "EG84294",
+        "summary": "The customer reported occasional video stuttering in 4K resolution while praising the new cinema mode."
+      }
+    },
+    {
+      "message": "Dear Support Team,\n\nI was hoping for a brief update on the upcoming feature roadmap. It has been a few months since the last release, and I find it a bit lacking that the new export options I requested last year have not yet been included. I would appreciate any information on when this might be addressed.\n\nBest regards,\nAlex Morgan",
+      "label": {
+        "category": "other",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "The customer asked for information about the feature roadmap regarding delayed export options."
+      }
+    },
+    {
+      "message": "I am unable to log into my account because the two-factor authentication code is not being sent to my phone number, and the backup codes I have registered are no longer accepted by the system. I need to access my profile to manage the subscription details associated with order EG18083 before the billing cycle closes at midnight tonight. The standard troubleshooting steps listed on the help page have already been attempted without success. Please resolve this access issue immediately so that I can verify the payment method and prevent any interruptions to my service.",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": "EG18083",
+        "summary": "The user is unable to authenticate due to a two-factor authentication failure and needs immediate account access to update billing information before the end of the day."
+      }
+    },
+    {
+      "message": "happy to help debug... occasional lag sync ledger open EG74739... nice workaround!",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": "EG74739",
+        "summary": "The customer is politely reporting occasional performance lags in the app's ledger synchronization and expressing gratitude."
+      }
+    },
+    {
+      "message": "Payment method. Add card. Verify. Error message. 'Invalid input'. Retry. Five times. Same error. Bank app. Works. Internet. Fine.",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The user attempts to add a new credit card to their profile but encounters a persistent error code during verification."
+      }
+    },
+    {
+      "message": "Subject: Promo Code Rejection\n\nHello,\n\nI find it completely insulting that my 50% upgrade discount code was rejected at checkout for the third time today. I verified the code multiple times, yet your system simply refuses to apply it. You promised this rate in my sales contract, and now you are trying to bill me full price. This is a blatant breach of trust and an outrageous display of poor software reliability. I refuse to pay the full amount until this discrepancy is corrected.\n\nRegards,\nJamie Ling",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The customer reports that a contractual discount code was repeatedly rejected at checkout and refuses to pay the full price."
+      }
+    },
+    {
+      "message": "Subject: App crashes on launch\n\nHello,\n\nI’m a loyal subscriber who appreciates the recent content additions. Lately, the mobile app has been crashing immediately after the splash screen on my Android phone. I haven’t lost access since I can stream via the web browser in the meantime, but it would be helpful if the app stability could be improved. I look forward to a fix so I can use the mobile app again.\n\nThanks,\nSarah",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "A customer reported that the mobile app crashes immediately upon launch on an Android device."
+      }
+    },
+    {
+      "message": "I noticed a charge of $45.00 for international roaming on my recent invoice, which does not match my plan details since I had disabled that feature. I have checked my usage logs and see no calls or data usage in foreign regions during that period. Could you please review the transaction history to determine how this fee was generated? I would appreciate clarification on whether this is an error or if a specific threshold was exceeded. Please let me know if you need any additional information from my side to proceed with the audit.",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer requests a review of an incorrect international roaming charge that contradicts their plan settings and usage logs."
+      }
+    },
+    {
+      "message": "I applied my promo code and it was rejected, yet I was still billed at full price. This is completely unacceptable; I demand a refund of the overpayment today.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The customer complained that a discount code was not applied and requested an immediate refund."
+      }
+    },
+    {
+      "message": "wtf?? i am suposd ot have vper member sip but my card got chrgd at the reglr prce agn. i told support dis 3 days ago an tye saily ingit wa a isue. this is totlly wsoft he frud i cant blive you an i am kllng off. EG28526",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG28526",
+        "summary": "The customer indicated they were charged at the standard price instead of the premium rate despite their membership status and stated they were canceling their account."
+      }
+    },
+    {
+      "message": "EG79237 testing 4K resolution on living room TV. Picture quality amazing. Color accuracy good. Impressed with latest codec support.",
+      "label": {
+        "category": "technical",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": "EG79237",
+        "summary": "The customer expressed satisfaction with the 4K resolution quality and color accuracy after testing the service on their television."
+      }
+    },
+    {
+      "message": "i received a credit note for the fee waiver on my flight change EG41362. really glad you guys honored the policy. its been a great experience dealing with your team so far, keep it up!",
+      "label": {
+        "category": "billing",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": "EG41362",
+        "summary": "The customer confirmed receipt of a fee waiver credit and praised the airline's support team."
+      }
+    },
+    {
+      "message": "My monthly billing amount increased by $12.00 this month, though I did not make any changes to my service plan or add additional devices. The previous three invoices reflect the correct subtotal, so this discrepancy is unexpected based on my usual consumption patterns. I would like to understand what specific services or taxes account for this additional cost. It would be helpful if you could break down the current statement item by item to see where the difference arises. I am simply trying to keep my records accurate for my personal bookkeeping.",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer inquires about an unexplained $12.00 increase in their monthly bill without any changes to their service plan."
+      }
+    },
+    {
+      "message": "I recently addressed my home address and noticed that the promotional financial wellness kit I signed up for is still being sent to my old location. I have updated my profile information, so the redirection should be handled automatically, but I want to ensure the new package reaches the correct street. There is no urgency as I do not need the materials today, but I am concerned about them getting lost in transit. Could you confirm that the delivery address has been successfully changed for this pending item?",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer requests confirmation that a pending promotional kit is being redirected to their new address after a recent profile update."
+      }
+    },
+    {
+      "message": "Payment failed but money gone. Total scam. Can't book flight before deadline. Worst fraud. Fix immediately.",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The customer's payment did not process successfully, but the funds were deducted, preventing a booking required before an upcoming deadline."
+      }
+    },
+    {
+      "message": "what the f*** is this? i got charged $15 for order EG85807 but it was supposed to be free on my annual plan. this is total bullshit and i want my money back now. you guys are a scam!!!",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": "EG85807",
+        "summary": "The customer disputes a $15 charge for order <ORDER_ID> that should have been waived under their annual plan."
+      }
+    },
+    {
+      "message": "I find the new feature set in the mobile app to be a bit confusing because the layout has changed without any clear explanation or guide. While I can still make calls and send messages, navigating to the settings section now takes several extra steps compared to the previous version. This is not a blocking issue, but it feels like a step backward in user experience design that I had grown accustomed to. I am hoping for a small update or a help guide that explains these changes, as the current interface feels unnecessarily complex for basic tasks.",
+      "label": {
+        "category": "other",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "The customer expressed dissatisfaction with the revised mobile app interface, noting that recent changes made navigation less intuitive for common tasks."
+      }
+    },
+    {
+      "message": "The customer service hold times have increased dramatically in the last month, often exceeding twenty minutes before an agent picks up. I do not have a critical issue that requires immediate resolution, but the extended wait times are becoming a source of mild frustration during my free time. It feels like the support infrastructure is not keeping up with the customer base size, which is a bit disheartening for a long-time subscriber. I am simply pointing this out as feedback, hoping that the team might consider adding more agents or improving the automated system to reduce these delays.",
+      "label": {
+        "category": "other",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": null,
+        "summary": "The customer provided feedback on the extended wait times for customer support, highlighting that the increased hold duration is becoming a recurring inconvenience."
+      }
+    },
+    {
+      "message": "i am so frraus ted an angy. ive been tryng to canc my plan for wks but everynt cound ge it. now i jus got chrg r for fe  more an nothng hape wehn you cals ubpot. this s uttery riduluos an i am takn lgl action against you rn!! EG93784",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG93784",
+        "summary": "The customer reported an inability to cancel their plan despite multiple attempts, resulting in an additional unexpected charge, and stated they were taking legal action."
+      }
+    },
+    {
+      "message": "arrived early EG11672 love the packaging. thanks team. great experience.",
+      "label": {
+        "category": "delivery",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": "EG11672",
+        "summary": "A customer reports that their package arrived earlier than expected and expresses thanks for the quality of the packaging."
+      }
+    },
+    {
+      "message": "My account was locked after I entered an incorrect password, and I cannot reset it to log in.",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The user reports their account is locked and unable to receive password reset instructions."
+      }
+    },
+    {
+      "message": "great, refund EG24965 already in account, happy with that",
+      "label": {
+        "category": "billing",
+        "priority": "low",
+        "sentiment": "positive",
+        "order_id": "EG24965",
+        "summary": "A customer confirms that a refund for order <ORDER_ID> was received and expresses satisfaction."
+      }
+    },
+    {
+      "message": "im trying to close my old subcription line but the system says i still have balance on it even though i paid off the invoice. this whole process is dragging on and i just want it done. case EG15032",
+      "label": {
+        "category": "account",
+        "priority": "low",
+        "sentiment": "negative",
+        "order_id": "EG15032",
+        "summary": "The customer is unable to close their subscription line due to a system error indicating an outstanding balance despite full payment."
+      }
+    },
+    {
+      "message": "I was genuinely surprised to see the discount applied correctly on my latest invoice, which I really appreciate. Could you please confirm if this rate will remain consistent for the next month?",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "A customer confirms a discount was applied correctly and asks if the rate will persist."
+      }
+    },
+    {
+      "message": "just wanted to say thanks for the quick recovery of my locked account. but i realky want to permanently close my profile, and there is no easy way to do it from here. how should i proceed?",
+      "label": {
+        "category": "account",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "User inquires about the procedure to permanently close their account."
+      }
+    },
+    {
+      "message": "Hi there,\n\nI am writing to let you know about a small issue with my recent order EG64661. When I try to view the tracking details, the page doesn't load and shows a blank white screen instead. Even though I haven't received the package yet, I was able to keep shopping on the main site without any other problems. I just thought I would mention it quickly so the team is aware. Thanks for your help!\n\nBest regards,\nJames",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": "EG64661",
+        "summary": "A customer reported that the tracking page for a specific order displays a blank screen while the rest of the website functions normally."
+      }
+    },
+    {
+      "message": "To whom it may concern,\n\nI am furious about the error message I am receiving when trying to pair my new phone with my router. The system says there is a compatibility issue, but the device is explicitly listed as supported on your website. I have spent two hours following your troubleshooting guides, and none of them work. The connectivity error persists no matter what I do. This is a complete waste of my time, and I am very disappointed by the lack of quality control in your setup process. I need a solution for this bug today.\n\nSincerely,\nElena Rossi",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "A user reports a persistent compatibility error when attempting to pair a supported smartphone with the provider's router despite following standard troubleshooting steps."
+      }
+    },
+    {
+      "message": "the app keeps crashing every time i try to call a ride befor my flight in 2 hours and it won't let me rebook order EG23352 this is making me miss my flight",
+      "label": {
+        "category": "technical",
+        "priority": "high",
+        "sentiment": "negative",
+        "order_id": "EG23352",
+        "summary": "The customer is unable to book a ride due to repeated app crashes before a flight departure in two hours."
+      }
+    },
+    {
+      "message": "YOU ARE ABSOLUTE CLOWNS!! My critical business shipment EG15323 is gone, and I need it delivered in the next two hours or I am filing a report with the authorities tonight!",
+      "label": {
+        "category": "delivery",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG15323",
+        "summary": "A customer is expressing extreme frustration at a missing critical shipment due to a two-hour delivery deadline and a threat of a formal report."
+      }
+    },
+    {
+      "message": "The website is loading every single time I try to update my plan, this is the worst experience I have ever had!",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "The customer encounters a loading error when attempting to modify their service plan on the website."
+      }
+    },
+    {
+      "message": "i paid for the trip but the payment failed and i am stuck at the station with my order EG16714 showing as unpaid so the driver won't let me in and i can't reopen the app to fix it",
+      "label": {
+        "category": "technical",
+        "priority": "high",
+        "sentiment": "negative",
+        "order_id": "EG16714",
+        "summary": "The customer is stranded at a station because the app displays an incorrect unpaid status for a completed payment, preventing ride entry."
+      }
+    },
+    {
+      "message": "boarding pass did not appear in app after checkout. i am at the gate now and cant scan it. my biometrics for security kiosk are failing too. booking ref EG52225. please fix asap as plane is closing doors",
+      "label": {
+        "category": "delivery",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": "EG52225",
+        "summary": "A traveler located at the airline gate reports that their digital boarding pass is not generating in the mobile app and requests immediate assistance for their flight referencing <ORDER_ID>."
+      }
+    },
+    {
+      "message": "question regarding split payment option missing in dashboard for EG10383. can feature be enabled for group rides? info needed.",
+      "label": {
+        "category": "other",
+        "priority": "medium",
+        "sentiment": "negative",
+        "order_id": "EG10383",
+        "summary": "The customer inquires about the absence of a split payment option for order <ORDER_ID> and asks if it can be enabled for group rides."
+      }
+    },
+    {
+      "message": "yur so damn stupid!!! i still haven't got my refund for the return i sent last week for order EG84010, this is the worst custmer service i have ever seen!!! give my money back NOW!!!",
+      "label": {
+        "category": "billing",
+        "priority": "high",
+        "sentiment": "angry",
+        "order_id": "EG84010",
+        "summary": "The customer inquired about a delayed refund for a returned item and expressed strong dissatisfaction."
+      }
+    },
+    {
+      "message": "merch kit delayed EG13529. really love the band. no trouble at all, just curious about the ETA. thanks for the great service so far.",
+      "label": {
+        "category": "delivery",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": "EG13529",
+        "summary": "The customer asked for an estimated arrival time for a delayed merchandise package while expressing satisfaction with the ongoing support experience."
+      }
+    },
+    {
+      "message": "I really appreciate the quick response times usually, and today I noticed that the search bar on the mobile app started glitching whenever I tried to use it. It keeps dropping the last few characters I type, which is a bit annoying but I can still find most items by browsing categories. I managed to complete my purchase without too much trouble, so it didn't stop me from shopping, but it is certainly slowing down the process. I thought I would let you know about this quirk since the rest of the interface is working perfectly. Thank you for maintaining such a generally stable platform despite this small hiccup.",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "positive",
+        "order_id": null,
+        "summary": "The user reports a minor input glitch in the mobile app search bar that slows down navigation but does not prevent transaction completion."
+      }
+    },
+    {
+      "message": "I am experiencing a persistent error when attempting to change my registered email address on my profile, which is preventing me from completing the ownership transfer for the subscription under order EG21306. The system displays a generic validation error every time I submit the new address, and I cannot proceed with the handover to the new primary user. This transfer needs to be finalized within twenty-four hours to meet the agreed-upon schedule for the account migration. I have checked that the browser cache has been cleared, but the issue persists. Please intervene to resolve the email verification blockage so the account transfer can be completed on time.",
+      "label": {
+        "category": "account",
+        "priority": "high",
+        "sentiment": "neutral",
+        "order_id": "EG21306",
+        "summary": "The user is blocked from changing their account email due to a validation error, preventing a scheduled account transfer that must be completed within a twenty-four-hour window."
+      }
+    },
+    {
+      "message": "I attempted to redeem a loyalty point voucher worth 10% off my bill, but the full original price was deducted from my bank account instead. The system indicated the discount was successfully applied before the confirmation screen, yet the final amount on my bank statement does not reflect the reduction. I have since stopped using other promo codes to avoid compounding any confusion with the accounts team. Could you verify if the credit is pending or if the transaction needs to be reprocessed? I would prefer to resolve this so my next payment reflects the correct discounted rate.",
+      "label": {
+        "category": "billing",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The customer reports a loyalty discount was not applied to their bank charge despite a successful confirmation on the platform."
+      }
+    }
+  ],
+  "notProcessed": [
+    {
+      "message": "Could you please provide information regarding the specific airport terminal where the departure gate for flight EG74476 will be located upon arrival at the destination? I am unfamiliar with the layout of that particular airport and would like to plan my transfer time accordingly to avoid any potential delays. It would be helpful if you could also indicate whether there are any transportation facilities available directly outside that terminal. I look forward to receiving these logistical details at your earliest convenience.",
+      "label": {
+        "category": "other",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": "EG74476",
+        "summary": "A customer inquired about the airport terminal location and available transportation options for a specific flight to help with their travel planning."
+      }
+    },
+    {
+      "message": "Hello,\n\nI am currently locked out of my account and see a message indicating that my profile needs to be re-verified after a recent security update. I have entered my password multiple times, but the access restriction remains. \n\nI would like to request that this lock be reviewed so I can log in and manage my subscriptions, including my most recent order EG58436.\n\nThank you,\nDavid",
+      "label": {
+        "category": "account",
+        "priority": "medium",
+        "sentiment": "neutral",
+        "order_id": "EG58436",
+        "summary": "A customer reports that their account is locked due to a security verification requirement and requests a review to restore their login access."
+      }
+    },
+    {
+      "message": "Subject: App crashing constantly\n\nDear Support Team,\n\nI am writing to express my absolute frustration with your mobile application. It has been crashing every single time I try to check my data usage for the past three days. I have tried restarting my phone and reinstalling the app, but it simply does not work. This is completely unacceptable! I rely on this app to manage my account, and it is ridiculous to have to visit a store just to see how much data I have left. I expect a fix immediately.\n\nBest regards,\nSarah Jenkins",
+      "label": {
+        "category": "technical",
+        "priority": "medium",
+        "sentiment": "angry",
+        "order_id": null,
+        "summary": "A customer reports that the mobile application crashes repeatedly when attempting to view data usage despite having reinstalled the app."
+      }
+    },
+    {
+      "message": "The search function within the payment history occasionally fails to return results when I type the exact merchant name, particularly if the name contains apostrophes or special characters. For example, searching for \"McDonald's\" does not pull up the relevant transactions, though searching for \"McDonald\" works without issue. This is a small inconvenience since I can manually browse the list or use broader keywords to find the correct entries. I am keeping this on my radar but it does not prevent me from completing any banking tasks.",
+      "label": {
+        "category": "technical",
+        "priority": "low",
+        "sentiment": "neutral",
+        "order_id": null,
+        "summary": "The user noted that the transaction search bar does not always recognize merchant names with apostrophes, requiring alternative search terms for accuracy."
+      }
+    }
+  ]
+}
