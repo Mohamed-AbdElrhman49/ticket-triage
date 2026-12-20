@@ -35,7 +35,6 @@ cfg = SFTConfig(
     gradient_accumulation_steps=4,     # batch فعلي = 16
     learning_rate=2e-4,
     lr_scheduler_type="cosine",
-    warmup_ratio=0.05,
     fp16=True,
     gradient_checkpointing=True,
     logging_steps=5,
